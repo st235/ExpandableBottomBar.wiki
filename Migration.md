@@ -1,0 +1,17 @@
+## Migration to _0.9_
+
+__Update note:__ really huge update. 
+
+|Description| Was | Now |
+|-----|-----|-----|
+| `onItemClickListener` removed | `bottomBar.onItemClickListener = { v, i -> }` | `bottomBar.onItemSelectedListener = { v, i -> }` |
+| `ExpandableBottomBarMenuItem.Builder.fun addItem(Int, Int, CharSequence, Int)` removed | `.addItem(R.id.icon_home, R.drawable.ic_home, "Raw Text", Color.GRAY)` | `.addItem(R.id.icon_likes, R.drawable.ic_likes).text("Raw Text").colorRes(R.color.colorLike).create()` |
+                        
+
+## Migration to _0.7_
+
+__Update note:__ for competent work with newer versions of the library, you may need to replace the Items Builders code.
+
+|Description| Was | Now |
+|-----|-----|-----|
+| Changes at `ExpandableBottomBarMenuItem.Builder`'s constructor | `ExpandableBottomBarMenuItem.Builder()` | `ExpandableBottomBarMenuItem.Builder(context = this)` |
