@@ -1,1 +1,1 @@
-Welcome to the ExpandableBottomBar wiki!
+Welcome to the ExpandableBottomBar wiki! I really appreciate u're using this library :smile: Hopefully, u'll find all required features there.
