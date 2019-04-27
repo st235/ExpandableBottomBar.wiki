@@ -1,6 +1,6 @@
 ## Migration to _0.9_
 
-__Update note:__ really huge update. 
+__Update note:__ really huge update, made with :heart:
 
 |Description| Was | Now |
 |-----|-----|-----|
