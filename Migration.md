@@ -1,3 +1,7 @@
+## Migration to _1.1.0_
+
+To avoid conflict in user custom view attributes names we have implemented view attributes extension `exb_` and menu items.
+
 ## Migration to _0.9_
 
 __Update note:__ really huge update, made with :heart:
