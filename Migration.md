@@ -1,3 +1,7 @@
+## Migration to _1.1.5_
+
+Migration XML declared menu property from `app:exb_icon` to native `android:icon`. Now you can reuse your whole android xml file between bottom bar and any android menu.
+
 ## Migration to _1.1.0_
 
 To avoid conflict in user custom view attributes names we have implemented view attributes extension `exb_` and menu items.
