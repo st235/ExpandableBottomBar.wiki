@@ -13,7 +13,7 @@ __Update note:__ really huge update, made with :heart:
 |Description| Was | Now |
 |-----|-----|-----|
 | `onItemClickListener` removed | `bottomBar.onItemClickListener = { v, i -> }` | `bottomBar.onItemSelectedListener = { v, i -> }` |
-| `ExpandableBottomBarMenuItem.Builder.fun addItem(Int, Int, CharSequence, Int)` removed | `.addItem(R.id.icon_home, R.drawable.ic_home, "Raw Text", Color.GRAY)` | `.addItem(R.id.icon_likes, R.drawable.ic_likes).text("Raw Text").colorRes(R.color.colorLike).create()` |
+| `ExpandableBottomBarMenuItem.Builder.addItem(Int, Int, CharSequence, Int)` removed | `.addItem(R.id.icon_home, R.drawable.ic_home, "Raw Text", Color.GRAY)` | `.addItem(R.id.icon_likes, R.drawable.ic_likes).text("Raw Text").colorRes(R.color.colorLike).create()` |
 | constraint layout's behavior classes moved into `behavior` package | `app:layout_behavior="github.com.st235.lib_expandablebottombar.ExpandableBottomBarScrollableBehavior"` | `app:layout_behavior="github.com.st235.lib_expandablebottombar.behavior.ExpandableBottomBarScrollableBehavior"` |
                         
 
