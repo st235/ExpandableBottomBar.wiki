@@ -1,3 +1,28 @@
+## Migration to _1.3.2_
+
+Renamed the following classes:
+
+| Was | Now |
+|-----|-----|
+| ExpandableBottomBarMenuItem | MenuItemDescriptor |
+| ItemBuildRequest | BuildRequest |
+| ExpandableBottomBarNotification | Notification |
+
+Deprecated methods:
+
+| Was | Use |
+|-----|-----|
+| ExpandableBottomBar#getNotificationFor | expandableBottomBar.getMenuItemFor(id).notification() |
+
+New methods:
+
+| Method | Description |
+|-----|-----|
+| ExpandableBottomBar#getMenuItemFor(@IdRes id: Int) | Returns menu item for the given id |
+| ExpandableBottomBar#getMenuItems() | Returns all menu items |
+
+Introduced `MenuItem` 
+
 ## Migration to _1.1.5_
 
 Migration XML declared menu property from `app:exb_icon` to native `android:icon`. Now you can reuse your whole android xml file between bottom bar and any android menu.
