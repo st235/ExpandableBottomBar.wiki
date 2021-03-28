@@ -21,7 +21,7 @@ New methods:
 | ExpandableBottomBar#getMenuItemFor(@IdRes id: Int) | Returns menu item for the given id |
 | ExpandableBottomBar#getMenuItems() | Returns all menu items |
 
-Introduced `MenuItem` 
+Note: Introduced `MenuItem` class
 
 ## Migration to _1.1.5_
 
