@@ -1,3 +1,36 @@
+## Migration to _1.4.0_
+
+Removed methods:
+
+| Name | Use |
+|-----|-----|
+| ExpandableBottomBar#setNotificationBadgeBackgroundColor | Was removed due to undefined behaviour in a few cases |
+| ExpandableBottomBar#setNotificationBadgeBackgroundColorRes | Was removed due to undefined behaviour in a few cases |
+| ExpandableBottomBar#setNotificationBadgeTextColor | Was removed due to undefined behaviour in a few cases |
+| ExpandableBottomBar#setNotificationBadgeTextColorRes | Was removed due to undefined behaviour in a few cases |
+| ExpandableBottomBar#getMenuItemFor | Menu#findItemById |
+| ExpandableBottomBar#getNotificationFor | Was completely removed due to deprecation level |
+| ExpandableBottomBar#addItems | Menu#add |
+| ExpandableBottomBar#getMenuItems | Menu#items or Menu#iterator |
+| ExpandableBottomBar#select | Menu#select |
+| ExpandableBottomBar#getSelected | Menu#selectedItem |
+
+New methods:
+
+| Method | Description |
+|-----|-----|
+| Menu#deselect | Removes selection from the selected item and selects the first visible item in menu |
+| Menu#remove | Removes the given menu item |
+| Menu#removesAll | Removes all menu items |
+
+Changed signature:
+
+| Method | Description |
+|-----|-----|
+| MenuItem#hide | Does not throw an exception if hide was performed on the selected item, in that case calls deselect from menu |
+
+Note: Introduced `Menu` class
+
 ## Migration to _1.3.2_
 
 Renamed the following classes:
